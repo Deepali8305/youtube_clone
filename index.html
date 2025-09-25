@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YouTube Clone with Watch View</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="left-section">
+      <button id="menuBtn" class="icon-btn">☰</button>
+      <div class="logo">YouTubeClone</div>
+    </div>
+    <div class="search-section">
+      <input id="searchInput" type="text" placeholder="Search"/>
+      <button id="searchBtn">🔍</button>
+    </div>
+    <div class="right-section">
+      <button class="icon-btn">📹</button>
+      <button class="icon-btn">🔔</button>
+      <button class="icon-btn profile">👤</button>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active">All</button>
+    <button class="tab">Music</button>
+    <button class="tab">Live</button>
+    <button class="tab">Gaming</button>
+    <button class="tab">News</button>
+    <button class="tab">Sports</button>
+    <button class="tab">Movies</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav>
+        <a href="#" class="side-item active">Home</a>
+        <a href="#" class="side-item">Shorts</a>
+        <a href="#" class="side-item">Subscriptions</a>
+        <a href="#" class="side-item">Library</a>
+        <a href="#" class="side-item">History</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <!-- HOME VIEW -->
+      <div id="homeView" class="home-view">
+        <div id="videosGrid" class="videos-grid"></div>
+      </div>
+
+      <!-- WATCH VIEW -->
+      <div id="watchView" class="watch-view hidden">
+        <div class="watch-left">
+          <div class="player-wrap">
+            <video id="player" controls playsinline></video>
+          </div>
+          <div class="video-details">
+            <h1 id="videoTitle">Video Title Example</h1>
+            <div class="channel-row">
+              <div class="channel-info">
+                <img id="channelAvatar" class="avatar" src="" alt="Channel Avatar"/>
+                <div>
+                  <div id="channelName" class="channel-name">Channel Name</div>
+                  <div id="subCount" class="small muted">1.2M subscribers</div>
+                </div>
+              </div>
+              <button id="subscribeBtn" class="btn subscribe">Subscribe</button>
+            </div>
+            <div class="video-stats muted small" id="videoStats">100K views • 2 days ago</div>
+            <div class="video-actions">
+              <button class="action-btn">👍 Like</button>
+              <button class="action-btn">👎 Dislike</button>
+              <button class="action-btn">Share</button>
+              <button class="action-btn">Save</button>
+            </div>
+            <div class="description muted" id="videoDescription">
+              This is a mock description. Replace with actual description. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+          </div>
+          <div class="comments-section">
+            <h3>Comments</h3>
+            <div id="commentsList"></div>
+          </div>
+        </div>
+        <aside class="watch-right">
+          <h3>Up Next</h3>
+          <div id="relatedList" class="related-list"></div>
+        </aside>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
